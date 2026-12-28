@@ -56,7 +56,28 @@ Route::view('/privacy-policy', 'privacy-policy')->name('privacy-policy');
 
 Route::view('/cookie-policy', 'cookie-policy')->name('cookie-policy');
 
+Route::get('/sitemap.xml', function () {
 
+    $urls = [
+        route('home'),
+        route('priceList'),
+        route('products'),
+        route('services'),
+        route('user.gallery'),
+        route('tour'),
+        route('chiSiamo'),
+        route('contatti'),
+        route('recensioni.index'),
+        route('privacy-policy'),
+        route('cookie-policy'),
+    ];
+
+    $products = Product::all();
+
+    return response()->view('sitemap', compact('urls', 'products'))
+        ->header('Content-Type', 'application/xml');
+
+})->name('sitemap');
 
 
 

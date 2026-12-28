@@ -1,5 +1,9 @@
 <x-layout>
 
+    @section('title', 'Listino Prezzi Barbiere Andria | Liso Barber Shop')
+
+    @section('meta_description', 'Consulta il listino prezzi di Liso Barber Shop ad Andria. Scopri i costi di taglio uomo, barba, rasatura e tutti i nostri servizi.')
+
     <section class="py-5" style="background-color: #ffffff; font-family: 'Playfair Display', serif; color: #333;"
         data-aos="fade-up">
 
@@ -27,18 +31,18 @@
                     <div class="list-group shadow-sm">
 
                         @foreach ($services as $service)
-                            <div class="list-group-item d-flex justify-content-between align-items-center price-item bg-white mb-2 shadow-sm"
-                                style="border: 1px solid #fff; border-radius: 0; transition: all 0.3s ease; color:#000">
+                        <div class="list-group-item d-flex justify-content-between align-items-center price-item bg-white mb-2 shadow-sm"
+                            style="border: 1px solid #fff; border-radius: 0; transition: all 0.3s ease; color:#000">
 
-                                <span>
-                                    {{ $service->name }}
-                                </span>
+                            <span>
+                                {{ $service->name }}
+                            </span>
 
-                                <strong>
-                                    da {{ $service->price }}€
-                                </strong>
+                            <strong>
+                                da {{ $service->price }}€
+                            </strong>
 
-                            </div>
+                        </div>
                         @endforeach
 
                     </div>

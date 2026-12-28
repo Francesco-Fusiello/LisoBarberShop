@@ -8,7 +8,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
     <title>Privacy Policy | Liso Barber Shop</title>
-
+    <meta name="description" content="Consulta l'informativa sulla privacy di Liso Barber Shop. Scopri come vengono trattati e protetti i dati personali degli utenti.">
     <style>
         * {
             box-sizing: border-box;

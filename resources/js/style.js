@@ -247,6 +247,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const track = document.querySelector('.reviews-track');
   const originalSlides = Array.from(document.querySelectorAll('.review-slide'));
   let index = 0;
+  if (!track || originalSlides.length === 0) return;
   let slideWidth = 0;
   let interval;
 

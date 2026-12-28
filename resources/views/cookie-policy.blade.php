@@ -8,7 +8,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
     <title>Cookie Policy | Liso Barber Shop</title>
-    
+    <meta name="description" content="Consulta la Cookie Policy di Liso Barber Shop. Scopri quali cookie e servizi di terze parti vengono utilizzati e come gestire le preferenze.">
     <style>
         * {
             box-sizing: border-box;

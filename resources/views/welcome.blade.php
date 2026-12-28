@@ -1,4 +1,7 @@
 <x-layout>
+    @section('title', 'Barbiere ad Andria | Liso Barber Shop – Taglio e Barba')
+
+    @section('meta_description', 'Liso Barber Shop ad Andria: taglio uomo, cura della barba e stile moderno. Scopri i nostri servizi e prenota il tuo appuntamento.')
     <section
         style="background-color: #ffffff; font-family: 'Playfair Display', serif; color: #000000; min-height: 100vh;">
 
@@ -76,7 +79,7 @@
                 </h3>
 
                 <div
-                    class="app-badges d-flex justify-content-center align-items-center flex-wrap gap-4"style="margin-left: -20px;">
+                    class="app-badges d-flex justify-content-center align-items-center flex-wrap gap-4" style="margin-left: -20px;">
 
                     <a href="https://apps.apple.com/it/app/liso-barber-shop/id6502577739" target="_blank"
                         class="store-badge">
@@ -117,7 +120,7 @@
             <div class="mosaic-grid col-md-10">
 
                 @foreach ($homeImages->take(11) as $image)
-                    <img src="{{ asset($image->image_path) }}" loading="lazy" decoding="async" alt="Liso Barber Shop">
+                <img src="{{ asset($image->image_path) }}" loading="lazy" decoding="async" alt="Liso Barber Shop">
                 @endforeach
 
             </div>
@@ -224,15 +227,15 @@
                             <div class="tour-images">
                                 <div class="tour-img-large">
                                     @if (isset($randomTourImages[0]))
-                                        <img src="{{ asset('storage/' . $randomTourImages[0]->image) }}"
-                                            alt="{{ $randomTourImages[0]->city }}">
+                                    <img src="{{ asset('storage/' . $randomTourImages[0]->image) }}"
+                                        alt="{{ $randomTourImages[0]->city }}">
                                     @endif
                                 </div>
 
                                 <div class="tour-img-small">
                                     @if (isset($randomTourImages[1]))
-                                        <img src="{{ asset('storage/' . $randomTourImages[1]->image) }}"
-                                            alt="{{ $randomTourImages[1]->city }}">
+                                    <img src="{{ asset('storage/' . $randomTourImages[1]->image) }}"
+                                        alt="{{ $randomTourImages[1]->city }}">
                                     @endif
                                 </div>
                             </div>
@@ -310,7 +313,7 @@
             </h2>
             <div class="luxury-hr-line bg-white mt-3 mx-auto"></div>
         </div>
-        <section class="container my-5 google-reviews-zara"data-aos="fade-up">
+        <section class="container my-5 google-reviews-zara" data-aos="fade-up">
 
             <!-- HEADER GOOGLE -->
             <div class="google-header d-flex justify-content-between align-items-center mb-4 m-2">
@@ -335,14 +338,14 @@
                         <div class="stars">
                             @for ($i = 0; $i < 5; $i++)
                                 <i
-                                    class="fas fa-star {{ $i < round($googleStats->average_rating) ? 'filled' : '' }}"></i>
-                            @endfor
+                                class="fas fa-star {{ $i < round($googleStats->average_rating) ? 'filled' : '' }}"></i>
+                                @endfor
                         </div>
                         <span class="rating-count">({{ $googleStats->total_reviews }})</span>
                     </div>
 
                     <a href="https://search.google.com/local/writereview?placeid={{ env('GOOGLE_PLACE_ID') }}"
-                        target="_blank" class="google-btn btn btn-outline-light"style="border-radius: 0;">
+                        target="_blank" class="google-btn btn btn-outline-light" style="border-radius: 0;">
                         Lascia la tua recensione
                     </a>
                 </div>
@@ -352,48 +355,48 @@
             <div class="reviews-slider">
                 <div class="row g-4 mt-4 reviews-track">
                     @foreach ($latestReviews as $review)
-                        <div class="col-md-4 review-slide">
-                            <div class="review-card position-relative p-3">
+                    <div class="col-md-4 review-slide">
+                        <div class="review-card position-relative p-3">
 
-                                <!-- Logo Google in alto a destra -->
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 533.5 544.3"
-                                    style="width:24px; height:24px; position:absolute; top:1rem; right:1rem;">
-                                    <path fill="#4285F4"
-                                        d="M533.5 278.4c0-18.4-1.5-36-4.3-53.2H272v100.8h146.9c-6.3 34-25 62.8-53.2 82v68h85.9c50.2-46.2 79.9-114.7 79.9-197.6z" />
-                                    <path fill="#34A853"
-                                        d="M272 544.3c71.7 0 132-23.7 176-64.5l-85.9-68c-23.8 15.9-54.1 25.3-90.1 25.3-69 0-127.3-46.5-148.2-109.2h-88.6v68.7c44.3 87.6 135.3 148.7 236.8 148.7z" />
-                                    <path fill="#FBBC05"
-                                        d="M123.7 361.1c-10.3-30.9-10.3-64.4 0-95.3V197h-88.6C14.9 257.3 0 310.8 0 366.1s14.9 108.8 35.1 161.1l88.6-68.7z" />
-                                    <path fill="#EA4335"
-                                        d="M272 107.3c37.4-.6 71.1 12.7 97.6 36.8l73.1-73.1C403.7 31.5 341.7 0 272 0 170.5 0 79.5 61.1 35.1 148.7l88.6 68.7c20.9-62.7 79.2-109.2 148.3-109.2z" />
-                                </svg>
+                            <!-- Logo Google in alto a destra -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 533.5 544.3"
+                                style="width:24px; height:24px; position:absolute; top:1rem; right:1rem;">
+                                <path fill="#4285F4"
+                                    d="M533.5 278.4c0-18.4-1.5-36-4.3-53.2H272v100.8h146.9c-6.3 34-25 62.8-53.2 82v68h85.9c50.2-46.2 79.9-114.7 79.9-197.6z" />
+                                <path fill="#34A853"
+                                    d="M272 544.3c71.7 0 132-23.7 176-64.5l-85.9-68c-23.8 15.9-54.1 25.3-90.1 25.3-69 0-127.3-46.5-148.2-109.2h-88.6v68.7c44.3 87.6 135.3 148.7 236.8 148.7z" />
+                                <path fill="#FBBC05"
+                                    d="M123.7 361.1c-10.3-30.9-10.3-64.4 0-95.3V197h-88.6C14.9 257.3 0 310.8 0 366.1s14.9 108.8 35.1 161.1l88.6-68.7z" />
+                                <path fill="#EA4335"
+                                    d="M272 107.3c37.4-.6 71.1 12.7 97.6 36.8l73.1-73.1C403.7 31.5 341.7 0 272 0 170.5 0 79.5 61.1 35.1 148.7l88.6 68.7c20.9-62.7 79.2-109.2 148.3-109.2z" />
+                            </svg>
 
-                                <!-- User -->
-                                <div class="review-user d-flex align-items-center gap-2">
-                                    <img src="{{ $review->profile_photo }}"
-                                        onerror="this.src='/images/avatar-placeholder.png'"
-                                        style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
-                                    <div class="user-meta">
-                                        <strong>{{ $review->author_name }}</strong>
-                                        <small>{{ $review->relative_time }}</small>
-                                    </div>
+                            <!-- User -->
+                            <div class="review-user d-flex align-items-center gap-2">
+                                <img src="{{ $review->profile_photo }}"
+                                    onerror="this.src='/images/avatar-placeholder.png'"
+                                    style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                                <div class="user-meta">
+                                    <strong>{{ $review->author_name }}</strong>
+                                    <small>{{ $review->relative_time }}</small>
                                 </div>
-
-                                <!-- Stars -->
-                                <div class="stars mb-2">
-                                    @for ($i = 0; $i < 5; $i++)
-                                        <i class="fas fa-star {{ $i < $review->rating ? 'filled' : '' }}"></i>
-                                    @endfor
-                                </div>
-
-                                <!-- Review text -->
-                                <p class="review-text"
-                                    style="color: #000 !important; font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; line-height: 1.7; font-style: normal;">
-                                    {{ Str::of($review->text)->explode('.')->first() }}.
-                                </p>
-
                             </div>
+
+                            <!-- Stars -->
+                            <div class="stars mb-2">
+                                @for ($i = 0; $i < 5; $i++)
+                                    <i class="fas fa-star {{ $i < $review->rating ? 'filled' : '' }}"></i>
+                                    @endfor
+                            </div>
+
+                            <!-- Review text -->
+                            <p class="review-text"
+                                style="color: #000 !important; font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; line-height: 1.7; font-style: normal;">
+                                {{ Str::of($review->text)->explode('.')->first() }}.
+                            </p>
+
                         </div>
+                    </div>
                     @endforeach
                 </div>
             </div>
@@ -421,100 +424,100 @@
                     style="max-width: 1140px; margin: auto; margin-top: 2rem;">
                     <div class="carousel-inner">
                         @foreach ($products as $index => $product)
-                            <div class="carousel-item {{ $index === 0 ? 'active' : '' }}">
-                                <div class="container">
-                                    <div class="row g-4 justify-content-center align-items-stretch">
+                        <div class="carousel-item {{ $index === 0 ? 'active' : '' }}">
+                            <div class="container">
+                                <div class="row g-4 justify-content-center align-items-stretch">
 
-                                        <!-- 1° PRODOTTO (Sempre visibile) -->
-                                        <div class="col-12 col-sm-6 col-lg-4 d-flex align-items-stretch">
-                                            <div
-                                                class="card border-0 shadow-sm w-100 h-100 d-flex flex-column bg-light">
-                                                <a href="{{ route('products.show', $product->id) }}">
-                                                    <img src="{{ Storage::url($product->image_path) }}"
-                                                        class="card-img-top" alt="{{ $product->name }}"
-                                                        style="height: 300px; object-fit: cover; width: 100%;">
-                                                </a>
-                                                <div class="card-body d-flex flex-column flex-grow-1"
-                                                    style="color:#000;">
-                                                    <!-- TITOLO CENTRATO -->
-                                                    <h5 class="card-title text-center"
-                                                        style="font-family: 'Playfair Display', serif; color:#000; font-size: 1.10rem; min-height: 3rem; display: flex; align-items: center; justify-content: center;">
-                                                        {{ $product->name }}
-                                                    </h5>
-                                                    <!-- FOOTER INVARIATO (Prezzo e Bottone ai lati) -->
-                                                    <div
-                                                        class="d-flex justify-content-between align-items-center mt-auto">
-                                                        <p class="card-text mb-0 fw-bold" style="color:#000;">
-                                                            €{{ number_format($product->price, 2) }}
-                                                        </p>
-                                                        <a href="{{ route('products.show', $product->id) }}"
-                                                            class="btn btn-dark btn-sm" style="border-radius: 0;">
-                                                            Visualizza
-                                                        </a>
-                                                    </div>
+                                    <!-- 1° PRODOTTO (Sempre visibile) -->
+                                    <div class="col-12 col-sm-6 col-lg-4 d-flex align-items-stretch">
+                                        <div
+                                            class="card border-0 shadow-sm w-100 h-100 d-flex flex-column bg-light">
+                                            <a href="{{ route('products.show', $product->id) }}">
+                                                <img src="{{ Storage::url($product->image_path) }}"
+                                                    class="card-img-top" alt="{{ $product->name }}"
+                                                    style="height: 300px; object-fit: cover; width: 100%;">
+                                            </a>
+                                            <div class="card-body d-flex flex-column flex-grow-1"
+                                                style="color:#000;">
+                                                <!-- TITOLO CENTRATO -->
+                                                <h5 class="card-title text-center"
+                                                    style="font-family: 'Playfair Display', serif; color:#000; font-size: 1.10rem; min-height: 3rem; display: flex; align-items: center; justify-content: center;">
+                                                    {{ $product->name }}
+                                                </h5>
+                                                <!-- FOOTER INVARIATO (Prezzo e Bottone ai lati) -->
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center mt-auto">
+                                                    <p class="card-text mb-0 fw-bold" style="color:#000;">
+                                                        €{{ number_format($product->price, 2) }}
+                                                    </p>
+                                                    <a href="{{ route('products.show', $product->id) }}"
+                                                        class="btn btn-dark btn-sm" style="border-radius: 0;">
+                                                        Visualizza
+                                                    </a>
                                                 </div>
                                             </div>
                                         </div>
-
-                                        <!-- 2° PRODOTTO (Tablet e Desktop) -->
-                                        @php $p2 = $products[($index + 1) % $products->count()]; @endphp
-                                        <div class="col-sm-6 col-lg-4 d-none d-sm-flex align-items-stretch">
-                                            <div
-                                                class="card border-0 shadow-sm w-100 h-100 d-flex flex-column bg-light">
-                                                <a href="{{ route('products.show', $p2->id) }}">
-                                                    <img src="{{ Storage::url($p2->image_path) }}"
-                                                        class="card-img-top"
-                                                        style="height: 300px; object-fit: cover; width: 100%;">
-                                                </a>
-                                                <div class="card-body d-flex flex-column flex-grow-1"
-                                                    style="color:#000;">
-                                                    <h5 class="card-title text-center"
-                                                        style="font-family: 'Playfair Display', serif; font-size: 1.10rem; min-height: 3rem; display: flex; align-items: center; justify-content: center;">
-                                                        {{ $p2->name }}
-                                                    </h5>
-                                                    <div
-                                                        class="d-flex justify-content-between align-items-center mt-auto">
-                                                        <p class="card-text mb-0 fw-bold">
-                                                            €{{ number_format($p2->price, 2) }}</p>
-                                                        <a href="{{ route('products.show', $p2->id) }}"
-                                                            class="btn btn-dark btn-sm"
-                                                            style="border-radius: 0;">Visualizza</a>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <!-- 3° PRODOTTO (Solo Desktop) -->
-                                        @php $p3 = $products[($index + 2) % $products->count()]; @endphp
-                                        <div class="col-lg-4 d-none d-lg-flex align-items-stretch">
-                                            <div
-                                                class="card border-0 shadow-sm w-100 h-100 d-flex flex-column bg-light">
-                                                <a href="{{ route('products.show', $p3->id) }}">
-                                                    <img src="{{ Storage::url($p3->image_path) }}"
-                                                        class="card-img-top"
-                                                        style="height: 300px; object-fit: cover; width: 100%;">
-                                                </a>
-                                                <div class="card-body d-flex flex-column flex-grow-1"
-                                                    style="color:#000;">
-                                                    <h5 class="card-title text-center"
-                                                        style="font-family: 'Playfair Display', serif; font-size: 1.10rem; min-height: 3rem; display: flex; align-items: center; justify-content: center;">
-                                                        {{ $p3->name }}
-                                                    </h5>
-                                                    <div
-                                                        class="d-flex justify-content-between align-items-center mt-auto">
-                                                        <p class="card-text mb-0 fw-bold">
-                                                            €{{ number_format($p3->price, 2) }}</p>
-                                                        <a href="{{ route('products.show', $p3->id) }}"
-                                                            class="btn btn-dark btn-sm"
-                                                            style="border-radius: 0;">Visualizza</a>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-
                                     </div>
+
+                                    <!-- 2° PRODOTTO (Tablet e Desktop) -->
+                                    @php $p2 = $products[($index + 1) % $products->count()]; @endphp
+                                    <div class="col-sm-6 col-lg-4 d-none d-sm-flex align-items-stretch">
+                                        <div
+                                            class="card border-0 shadow-sm w-100 h-100 d-flex flex-column bg-light">
+                                            <a href="{{ route('products.show', $p2->id) }}">
+                                                <img src="{{ Storage::url($p2->image_path) }}"
+                                                    class="card-img-top"
+                                                    style="height: 300px; object-fit: cover; width: 100%;">
+                                            </a>
+                                            <div class="card-body d-flex flex-column flex-grow-1"
+                                                style="color:#000;">
+                                                <h5 class="card-title text-center"
+                                                    style="font-family: 'Playfair Display', serif; font-size: 1.10rem; min-height: 3rem; display: flex; align-items: center; justify-content: center;">
+                                                    {{ $p2->name }}
+                                                </h5>
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center mt-auto">
+                                                    <p class="card-text mb-0 fw-bold">
+                                                        €{{ number_format($p2->price, 2) }}</p>
+                                                    <a href="{{ route('products.show', $p2->id) }}"
+                                                        class="btn btn-dark btn-sm"
+                                                        style="border-radius: 0;">Visualizza</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- 3° PRODOTTO (Solo Desktop) -->
+                                    @php $p3 = $products[($index + 2) % $products->count()]; @endphp
+                                    <div class="col-lg-4 d-none d-lg-flex align-items-stretch">
+                                        <div
+                                            class="card border-0 shadow-sm w-100 h-100 d-flex flex-column bg-light">
+                                            <a href="{{ route('products.show', $p3->id) }}">
+                                                <img src="{{ Storage::url($p3->image_path) }}"
+                                                    class="card-img-top"
+                                                    style="height: 300px; object-fit: cover; width: 100%;">
+                                            </a>
+                                            <div class="card-body d-flex flex-column flex-grow-1"
+                                                style="color:#000;">
+                                                <h5 class="card-title text-center"
+                                                    style="font-family: 'Playfair Display', serif; font-size: 1.10rem; min-height: 3rem; display: flex; align-items: center; justify-content: center;">
+                                                    {{ $p3->name }}
+                                                </h5>
+                                                <div
+                                                    class="d-flex justify-content-between align-items-center mt-auto">
+                                                    <p class="card-text mb-0 fw-bold">
+                                                        €{{ number_format($p3->price, 2) }}</p>
+                                                    <a href="{{ route('products.show', $p3->id) }}"
+                                                        class="btn btn-dark btn-sm"
+                                                        style="border-radius: 0;">Visualizza</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
                                 </div>
                             </div>
+                        </div>
                         @endforeach
                     </div>
 

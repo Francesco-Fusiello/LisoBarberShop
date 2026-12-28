@@ -1,2 +1,5 @@
 User-agent: *
 Disallow:
+
+# Sitemap
+# Da completare con il dominio definitivo prima della pubblicazione
