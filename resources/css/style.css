@@ -165,6 +165,37 @@ h1, h2 {
 #navbarNav.menu-animating .nav-item:nth-child(8) { animation-delay: 0.44s; }
 #navbarNav.menu-animating .nav-item:nth-child(9) { animation-delay: 0.48s; }
 }
+/* HAMBURGER MINIMAL */
+.navbar-toggler {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 8px;
+}
+
+.navbar-toggler:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+    background-image: none !important;
+    display: block;
+    width: 25px;
+    height: 18px;
+    position: relative;
+    border-top: 1.5px solid #000;
+    border-bottom: 1.5px solid #000;
+}
+
+.navbar-toggler-icon::after {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 0;
+    width: 100%;
+    border-top: 1.5px solid #000;
+}
 
 @keyframes menuItemReveal {
     from {
