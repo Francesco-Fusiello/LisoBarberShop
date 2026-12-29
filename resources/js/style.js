@@ -706,28 +706,30 @@ document.addEventListener('DOMContentLoaded', function () {
         menu.classList.remove('menu-animating');
     });
 
-    function closeMenuOnScroll() {
-        if (
-            window.innerWidth < 992 &&
-            (
-                menu.classList.contains('show') ||
-                menu.classList.contains('collapsing')
-            )
-        ) {
-            bootstrap.Collapse.getOrCreateInstance(menu, {
-                toggle: false
-            }).hide();
-        }
+  function closeMenuOnScroll(event) {
+    if (window.innerWidth >= 992) return;
+
+    // Ignora lo scroll effettuato dentro il menu
+    if (event.target instanceof Node && menu.contains(event.target)) {
+        return;
     }
 
-    // Intercetta lo scroll anche quando avviene su elementi interni
-    document.addEventListener('scroll', closeMenuOnScroll, {
-        passive: true,
-        capture: true
-    });
+    if (
+        menu.classList.contains('show') ||
+        menu.classList.contains('collapsing')
+    ) {
+        bootstrap.Collapse.getOrCreateInstance(menu, {
+            toggle: false
+        }).hide();
+    }
+}
+
+// Intercetta lo scroll anche quando avviene su elementi interni
+document.addEventListener('scroll', closeMenuOnScroll, {
+    passive: true,
+    capture: true
 });
-
-
+});
 
 
 

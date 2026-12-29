@@ -165,6 +165,18 @@ h1, h2 {
 #navbarNav.menu-animating .nav-item:nth-child(8) { animation-delay: 0.44s; }
 #navbarNav.menu-animating .nav-item:nth-child(9) { animation-delay: 0.48s; }
 }
+
+/* SCROLL INTERNO NAVBAR SU MOBILE */
+@media (max-width: 991.98px) {
+    #navbarNav {
+        max-height: calc(100vh - 80px);
+        max-height: calc(100dvh - 80px);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-y: contain;
+    }
+}
+
 /* HAMBURGER MINIMAL */
 .navbar-toggler {
     border: none !important;

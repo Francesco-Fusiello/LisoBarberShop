@@ -70,7 +70,7 @@
 
                 <div class="team-card">
                     <div class="team-image">
-                        <img src="/images/WhoWeAre/Gianfranco.jpeg" alt="Gianfranco Liso">
+                        <img src="/images/WhoWeAre/Gianfr.webp" alt="Gianfranco Liso">
                     </div>
                     <div class="team-info">
                         <h3>Gianfranco Liso</h3>
@@ -80,33 +80,33 @@
 
                 <div class="team-card">
                     <div class="team-image">
-                        <img src="/images/WhoWeAre/Giuseppe.jpeg" alt="Giuseppe Zingaro">
+                        <img src="/images/WhoWeAre/Giuseppe.webp" alt="Giuseppe Zingaro">
                     </div>
                     <div class="team-info">
                         <h3>Giuseppe Zingaro</h3>
                         <p>Barber</p>
                     </div>
                 </div>
-
                 <div class="team-card">
                     <div class="team-image">
-                        <img src="/images/WhoWeAre/Salvatore.jpeg" alt="Salvatore Lomuscio">
-                    </div>
-                    <div class="team-info">
-                        <h3>Salvatore Lomuscio</h3>
-                        <p>Barber</p>
-                    </div>
-                </div>
-
-                <div class="team-card">
-                    <div class="team-image">
-                        <img src="/images/WhoWeAre/Dario.jpeg" alt="Dario Leonetti">
+                        <img src="/images/WhoWeAre/scaled_Darioo.webp" alt="Dario Leonetti">
                     </div>
                     <div class="team-info">
                         <h3>Dario Leonetti</h3>
                         <p>Barber</p>
                     </div>
                 </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="/images/WhoWeAre/Simo.webp" alt="Salvatore Lomuscio">
+                    </div>
+                    <div class="team-info">
+                        <h3>Simone Lomuscio</h3>
+                        <p>Barber</p>
+                    </div>
+                </div>
+
 
             </div>
 
